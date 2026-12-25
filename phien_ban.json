@@ -1,0 +1,17 @@
+{
+  "de": {
+    "file": "DeThi.mosdata",
+    "sha256": "ec14cfff5f9406cf0876c77f155a648c3baa2ab8031a37d06a906c30ac2e0eee",
+    "size": 43982513,
+    "id": "cbc1d83736378395",
+    "min_app": "2026.12.25.2"
+  },
+  "app": {
+    "file": "BanhMiOffice_Setup.exe",
+    "sha256": "8c163e0d96822bcbcb7367bfcedb7b9e89d09630cd6c99b3fc199f0ac64ab235",
+    "size": 75807216,
+    "version": "2026.12.25.2"
+  },
+  "ghi_chu": "",
+  "ngay": "2026-12-25 12:11"
+}
