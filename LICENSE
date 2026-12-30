@@ -1,0 +1,43 @@
+ĐIỀU KHOẢN SỬ DỤNG PHẦN MỀM BANHMIOFFICE
+
+Bản quyền (c) 2026 Chí Thiện. Bảo lưu mọi quyền.
+
+BanhMiOffice (gồm ứng dụng, bộ cài, gói đề, bộ chấm, giáo trình, hình ảnh giao diện và tài liệu đi kèm, sau đây gọi là "Phần mềm")
+là phần mềm thương mại, được bảo hộ theo pháp luật Việt Nam về sở hữu trí tuệ và các điều ước quốc tế liên quan. Phần mềm được cấp
+phép sử dụng, không bán đứt quyền sở hữu. Không ai được sử dụng Phần mềm khi chưa được tác giả cấp phép theo các điều dưới đây.
+
+1. Cấp phép
+   a) Phần mềm chỉ được sử dụng khi có mã kích hoạt hoặc tài khoản hợp lệ do tác giả, hoặc trường / trung tâm được tác giả ủy quyền,
+      cấp. Phạm vi sử dụng (số máy, số lượt làm bài, thời hạn) theo mã hoặc tài khoản đó.
+   b) Người được cấp phép chỉ được dùng Phần mềm để học, luyện thi hoặc giảng dạy trong phạm vi đã cấp.
+   c) Bộ cài trong kho này được phép tải về và cài đặt cho mục đích trên.
+
+2. Hạn chế. Người sử dụng không được:
+   a) dịch ngược, giải mã, tháo rời, sửa đổi Phần mềm; trích xuất gói đề, đáp án, tiêu chí chấm; hoặc vô hiệu hóa / né tránh cơ chế
+      kích hoạt và kiểm tra bản quyền;
+   b) tạo, chia sẻ, mua bán mã kích hoạt hoặc tài khoản không do tác giả hoặc đơn vị được ủy quyền cấp;
+   c) sao chép, đăng tải, phân phối lại đề, giáo trình hoặc hình ảnh của Phần mềm;
+   d) cho thuê, bán lại, phân phối lại Phần mềm dưới tên khác hoặc như một phần của sản phẩm khác khi chưa có đồng ý bằng văn bản.
+
+3. Tên và logo. Tên BanhMiOffice, logo và bộ ảnh đại diện môn học thuộc về tác giả. Giấy phép này không trao quyền dùng chúng cho sản
+   phẩm, dịch vụ hoặc quảng cáo khác khi chưa có đồng ý bằng văn bản.
+
+4. Dữ liệu. Khi kích hoạt, đăng nhập và nộp bài, Phần mềm gửi thông tin tài khoản (tên đăng nhập, họ tên, email, lớp nếu có), mã thiết
+   bị và kết quả làm bài lên máy chủ do tác giả quản lý (Google Apps Script, Google Sheets) để cấp phép và lưu lịch sử điểm. Email
+   chỉ dùng để khôi phục tài khoản, không dùng cho quảng cáo. Chi tiết ở Chính sách bảo mật trong phần mềm (màn hình Tạo tài khoản). Trường /
+   trung tâm sử dụng tự chịu trách nhiệm thông báo và xin đồng ý của học viên theo quy định pháp luật về dữ liệu cá nhân.
+
+5. Không bảo đảm. Phần mềm được cung cấp "như hiện có". Trong phạm vi pháp luật cho phép, tác giả không chịu trách nhiệm cho thiệt hại
+   gián tiếp, mất dữ liệu hoặc gián đoạn học tập phát sinh từ việc sử dụng Phần mềm. Kết quả luyện tập không bảo đảm kết quả thi thật.
+
+6. Chấm dứt. Vi phạm các điều trên thì quyền sử dụng tự chấm dứt; tác giả có quyền thu hồi mã kích hoạt, khóa tài khoản mà không hoàn phí.
+
+7. Thành phần bên thứ ba. Phần mềm có dùng thư viện của bên thứ ba (Qt và PySide6 theo LGPL v3, các thư viện khác theo MIT, BSD,
+   Apache-2.0, PSF...) và một số ảnh trong đề theo giấy phép Creative Commons hoặc thuộc phạm vi công cộng. Các thành phần đó giữ nguyên
+   giấy phép riêng của chúng; điều khoản này không hạn chế quyền mà các giấy phép đó trao, kể cả quyền
+   thay thế Qt / PySide6 và dịch ngược để gỡ lỗi cho việc thay thế đó theo LGPL v3. Chi tiết: thư mục _internal\giay_phep.
+
+8. Nhãn hiệu. BanhMiOffice là sản phẩm độc lập, không liên kết với Microsoft hay Certiport. Microsoft, Word, Excel, PowerPoint và
+   Microsoft Office Specialist là nhãn hiệu của Microsoft.
+
+Liên hệ cấp mã, hỗ trợ: Chí Thiện - thientc.mos@gmail.com
